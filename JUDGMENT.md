@@ -1,21 +1,23 @@
 # Judgment: The Router's Alibi
 
-Contest: `u-adzinsyariif-the-router-s-alibi-28df300e`, $2.20 winner-takes-all,
-closes 2026-12-05T13:00:00Z. Judge: pairwise, criteria in order from
-`competition.yaml` / `RULES.txt`:
+Contest: `u-adzinsyariif-the-router-s-alibi-28df300e`, $2.20
+winner-takes-all, closes 2026-12-05T13:00:00Z. The judge is pairwise,
+scored on the five criteria in `competition.yaml` / `RULES.txt`, in order:
 
-1. The line is the WiFi router's excuse for dropping the connection at the
-   worst possible moment (a line that is not that loses to any line that is).
-2. Real turn or misdirection; the laugh comes from where the sentence swerves.
-3. The router sounds like a person with a personality and a flimsy excuse,
-   not a generic error message with a joke stapled on.
+1. The line is the WiFi router's excuse for dropping the connection at
+   the worst possible moment. A line that is not that loses to any line
+   that is.
+2. A real turn or misdirection: the laugh comes from where the sentence
+   swerves, not from the premise alone.
+3. The router sounds like a person with a personality and a flimsy
+   excuse, not a generic error message with a joke stapled on.
 4. Fresh, not a rerun of the same outage joke everyone has heard.
-5. Lands for a general reader, no setup that has to be explained.
+5. Lands for a general reader, no setup that has to be explained first.
 
-Leaderboard note: the board is blind (sourceWithheld) and 0 entries were
-visible when the contest was found, so there is no top-entry pattern to quote.
-No pattern is invented here; the judgment below is against the kit criteria
-only. The 3 anchors and 3 rungs are sealed house texts, not visible either.
+The board is blind (sourceWithheld) and showed 0 entries when the contest
+was found, so there is no top-entry pattern to quote here and none is
+invented. The judgment below is against the kit criteria only. The 3
+anchors and 3 rungs are sealed house texts, not visible either.
 
 ## Candidates (all single-line, 1-140 chars)
 
@@ -28,33 +30,33 @@ only. The 3 anchors and 3 rungs are sealed house texts, not visible either.
 
 ## Pairwise simulation (first differing criterion decides)
 
-- A vs B: B wins, margin 1. A swerves twice (microwave, too polite), but the
-  microwave is the canonical WiFi excuse, so B wins clearly on freshness (4),
-  which outweighs A's small edge on turn (2).
-- A vs C: C wins, margin 2. Double turn (good news/bad news, then "we both
-  needed a break") beats A's single blame-shift on criterion 2.
-- A vs D: A wins, margin 1. A's "too polite to fight a kitchen appliance" is
+- A vs B: B wins, margin 1. A swerves twice (microwave, too polite), but
+  the microwave is the canonical WiFi excuse, so B wins clearly on
+  freshness (4), which outweighs A's small edge on turn (2).
+- A vs C: C wins, margin 2. The double turn (good news/bad news, then "we
+  both needed a break") beats A's single blame-shift on criterion 2.
+- A vs D: A wins, margin 1. "Too polite to fight a kitchen appliance" is
   a more personal, flimsier excuse (3) than D's corporate contract voice.
 - A vs E: A wins, margin 4. E is an alibi, not an excuse for the drop: it
-  denies involvement instead of excusing it, so it loses on criterion 1 to
-  any line that is the router's excuse.
-- A vs F: F wins, margin 2. Both excuse a worst-moment drop; F's
-  "per my last email" angle is fresher (4) than the shopworn microwave, and
-  its router has the sharper personality (3).
-- B vs C: C wins, margin 2. C's double turn beats B's single jealousy reveal
-  on criterion 2.
-- B vs D: B wins, margin 2. Jealous partner is a person with a flimsy excuse
-  (3); D's bureaucrat is a voice, not a person.
+  denies involvement instead of excusing it, so it loses on criterion 1
+  to any line that is the router's excuse.
+- A vs F: F wins, margin 2. Both excuse a worst-moment drop; F's "per my
+  last email" angle is fresher (4) than the shopworn microwave, and its
+  router has the sharper personality (3).
+- B vs C: C wins, margin 2. C's double turn beats B's single jealousy
+  reveal on criterion 2.
+- B vs D: B wins, margin 2. A jealous partner is a person with a flimsy
+  excuse (3); D's bureaucrat is a voice, not a person.
 - B vs E: B wins, margin 4. Same criterion-1 failure as above for E.
 - B vs F: F wins, margin 2. F's swerve (stopping a rude email) is sharper
   than jealousy on criterion 2, and the office-email angle is fresher (4).
 - C vs D: C wins, margin 2. Double turn (2) beats the contract punchline.
 - C vs E: C wins, margin 4. Criterion 1 again.
 - C vs F: F wins, margin 1. Both have a double-beat turn and a confessing
-  router; F edges it on freshness (4), "per my last email" is a newer angle
-  for a router joke than a gaming "final round", and on reach (5), office
-  email is at least as universal as gaming finals.
-- D vs E: D wins, margin 4. D is an excuse for the drop; E is not (criterion 1).
+  router; F edges it on freshness (4), "per my last email" is a newer
+  angle for a router joke than a gaming "final round", and on reach (5),
+  office email is at least as universal as gaming finals.
+- D vs E: D wins, margin 4. D is an excuse for the drop; E is not (1).
 - D vs F: F wins, margin 3. F beats D on turn (2), personality (3), and
   freshness (4).
 - E vs F: F wins, margin 4. Criterion 1.
@@ -85,7 +87,8 @@ it, but the phrase is widely understood and the sentence still parses as
 "the router stopped a rude email", so the joke survives.
 
 Kit: fresh download, bundle_sha256
-0187fdbd5385423b729ece2247cddea24ede810b21297960ae5c54ff120c75a9. The kit
-CLI first reported level 95 vs site level 96 at init time; the kit was
-re-downloaded right after init and the bundle hash is unchanged, so only
-the CLI/site level moved, not the competition bundle.
+0187fdbd5385423b729ece2247cddea24ede810b21297960ae5c54ff120c75a9, kit
+level 96, same as the site. The first kit copy reported level 95 vs site
+level 96 at init time; the kit was re-downloaded right after init and the
+bundle hash is unchanged, so only the CLI/site level moved, not the
+competition bundle.
